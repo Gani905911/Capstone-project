@@ -1,0 +1,529 @@
+.login-container {
+    position: relative;
+    overflow: hidden;
+    padding: 32px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(155deg, #0A1E1A 0%, #112A24 45%, #0F172A 100%);
+    background-size: 200% 200%;
+    animation: bgBistroShift 14s ease infinite;
+}
+
+.login-bg-animation {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.bg-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(65px);
+    opacity: 0.45;
+}
+
+.glow-1 {
+    width: 280px;
+    height: 280px;
+    top: -80px;
+    left: -70px;
+    background: radial-gradient(circle, rgba(16, 185, 129, 0.55) 0%, transparent 70%);
+    animation: glowDrift 11s ease-in-out infinite;
+}
+
+.glow-2 {
+    width: 300px;
+    height: 300px;
+    bottom: -90px;
+    right: -70px;
+    background: radial-gradient(circle, rgba(245, 158, 11, 0.25) 0%, transparent 70%);
+    animation: glowDrift 14s ease-in-out infinite reverse;
+}
+
+/* Rising Aroma / Steam Ribbons */
+.steam-svg {
+    position: absolute;
+    width: 120px;
+    height: 320px;
+    opacity: 0.65;
+    will-change: transform, opacity;
+}
+
+.steam-left {
+    left: -10px;
+    bottom: 6%;
+    animation: steamRise 7s ease-in-out infinite;
+}
+
+.steam-right {
+    right: -10px;
+    top: 4%;
+    animation: steamRise 8.5s ease-in-out infinite reverse;
+}
+
+/* Minimalist Line-Art Culinary Motifs */
+.culinary-motif {
+    position: absolute;
+    color: rgba(167, 243, 208, 0.26);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    will-change: transform;
+}
+
+.motif-1 {
+    top: 8%;
+    left: 10%;
+    animation: motifFloatA 9s ease-in-out infinite;
+}
+
+.motif-2 {
+    top: 16%;
+    right: 11%;
+    color: rgba(253, 230, 138, 0.24);
+    animation: motifFloatB 11s ease-in-out infinite;
+}
+
+.motif-3 {
+    bottom: 16%;
+    left: 8%;
+    color: rgba(253, 230, 138, 0.22);
+    animation: motifFloatB 10s ease-in-out infinite;
+}
+
+.motif-4 {
+    bottom: 12%;
+    right: 10%;
+    animation: motifFloatA 12s ease-in-out infinite;
+}
+
+/* Undulating Culinary Waves */
+.culinary-wave {
+    position: absolute;
+    bottom: 0;
+    left: -15%;
+    width: 130%;
+    height: 150px;
+    will-change: transform;
+}
+
+.wave-back path {
+    fill: rgba(16, 185, 129, 0.12);
+}
+
+.wave-front path {
+    fill: rgba(52, 211, 153, 0.08);
+}
+
+.wave-back {
+    animation: waveSway 10s ease-in-out infinite;
+}
+
+.wave-front {
+    animation: waveSway 13s ease-in-out infinite reverse;
+}
+
+@keyframes bgBistroShift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+@keyframes glowDrift {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(32px, 38px) scale(1.1);
+    }
+}
+
+@keyframes steamRise {
+    0%, 100% {
+        transform: translateY(14px) scaleY(0.96);
+        opacity: 0.35;
+    }
+    50% {
+        transform: translateY(-18px) scaleY(1.06);
+        opacity: 0.78;
+    }
+}
+
+@keyframes motifFloatA {
+    0%, 100% {
+        transform: translateY(0) rotate(-6deg);
+    }
+    50% {
+        transform: translateY(-16px) rotate(8deg);
+    }
+}
+
+@keyframes motifFloatB {
+    0%, 100% {
+        transform: translateY(0) rotate(6deg);
+    }
+    50% {
+        transform: translateY(14px) rotate(-8deg);
+    }
+}
+
+@keyframes waveSway {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-6%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .login-container,
+    .bg-glow,
+    .steam-svg,
+    .culinary-motif,
+    .culinary-wave {
+        animation: none;
+    }
+}
+
+.login-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 380px;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 24px;
+    padding: 28px 24px 24px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-header {
+    margin-bottom: 20px;
+}
+
+.login-logo {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 4px;
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.15));
+    animation: rock 4s ease-in-out infinite;
+    transform-origin: center bottom;
+}
+
+@keyframes rock {
+
+    0%,
+    100% {
+        transform: rotate(-3deg);
+    }
+
+    50% {
+        transform: rotate(3deg);
+    }
+}
+
+.login-header h1 {
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 4px;
+    color: #1A1A1A;
+}
+
+.login-header p {
+    color: #757575;
+    font-size: 15px;
+}
+
+.login-form {
+    width: 100%;
+    gap: 14px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.login-field-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    width: 100%;
+}
+
+.login-field-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #374151;
+    padding-left: 4px;
+}
+
+.login-input-box {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 14px;
+    background: #F8FAFC;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 14px;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.login-input-box:focus-within {
+    border-color: #43A047;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(67, 160, 71, 0.16);
+    transform: translateY(-1px);
+}
+
+.login-input-icon {
+    color: #64748B;
+    flex-shrink: 0;
+    transition: color 0.2s ease;
+}
+
+.login-input-box:focus-within .login-input-icon {
+    color: #43A047;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    background: transparent;
+    font-size: 15px;
+    font-family: inherit;
+    color: #1A1A1A;
+    outline: none;
+}
+
+.input-field::placeholder {
+    color: #9CA3AF;
+}
+
+.password-toggle-btn {
+    background: none;
+    border: none;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9CA3AF;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.password-toggle-btn:hover {
+    color: #43A047;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: var(--radius-lg);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(255, 112, 67, 0.3);
+    transition: transform 0.1s;
+    width: 100%;
+}
+
+.login-form .btn-primary,
+.login-submit-btn {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    margin-top: 6px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #047857 0%, #10B981 55%, #059669 100%);
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+    letter-spacing: 0.2px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    box-shadow: 0 10px 22px rgba(5, 150, 105, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.login-submit-btn::after {
+    content: '';
+    position: absolute;
+    top: -60%;
+    left: -80%;
+    width: 55%;
+    height: 220%;
+    background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.3) 50%, transparent 75%);
+    transform: rotate(18deg);
+    animation: loginBtnSheen 4.2s infinite ease-in-out;
+    pointer-events: none;
+}
+
+.login-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(5, 150, 105, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    filter: brightness(1.04);
+}
+
+.login-submit-btn:active {
+    transform: scale(0.98);
+    box-shadow: 0 6px 14px rgba(5, 150, 105, 0.24);
+}
+
+.login-btn-icon {
+    opacity: 0.92;
+    flex-shrink: 0;
+}
+
+.login-btn-arrow {
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+}
+
+.login-submit-btn:hover .login-btn-arrow {
+    transform: translateX(4px);
+}
+
+@keyframes loginBtnSheen {
+    0%, 65% {
+        left: -80%;
+    }
+    90%, 100% {
+        left: 140%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .login-submit-btn::after {
+        animation: none;
+    }
+}
+
+.auth-toggle {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #4B5563;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #4B5563;
+    justify-content: flex-start;
+    padding: 0 4px;
+}
+
+.checkbox-container input {
+    cursor: pointer;
+    accent-color: var(--primary);
+}
+
+.toggle-link {
+    color: #2E7D32;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    margin-left: 4px;
+    transition: color 0.2s;
+}
+
+.toggle-link:hover {
+    color: #1B5E20;
+    text-decoration: underline;
+}
+
+.terms-link {
+    color: var(--primary);
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.auth-divider {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 14px;
+    color: #94A3B8;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #E2E8F0;
+}
+
+.google-auth-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    border: 1.5px solid #CBD5E1;
+    background: #FFFFFF;
+    color: #1E293B;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    transition: all 0.2s ease;
+    margin-bottom: 10px;
+}
+
+.google-auth-btn:hover:not(:disabled) {
+    background: #F8FAFC;
+    border-color: #94A3B8;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    transform: translateY(-1px);
+}
+
+.google-auth-btn:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.google-auth-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.google-icon {
+    flex-shrink: 0;
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .primary { fill: #C05832; } /* Rusty Orange */
+      .accent { fill: #7D8E48; } /* Olive Green */
+      .highlight { fill: #E8C065; } /* Mustard Yellow */
+      .white { fill: #FFFFFF; }
+    </style>
+  </defs>
+
+  <!-- Background Sun/Circle Highlight -->
+  <circle cx="250" cy="220" r="100" class="highlight" opacity="0.9"/>
+  <circle cx="250" cy="220" r="85" fill="#FFF8E7"/>
+
+  <!-- Chef Hat -->
+  <path d="M220,150 C210,135 220,115 240,115 C245,115 250,118 250,118 C250,118 255,115 260,115 C280,115 290,135 280,150" fill="none" stroke="#C05832" stroke-width="3" stroke-linecap="round"/>
+  <path d="M215,150 L285,150" stroke="#C05832" stroke-width="3" fill="none"/>
+  <path d="M220,145 L220,155 M280,145 L280,155" stroke="#C05832" stroke-width="2"/>
+
+  <!-- Circular Plate Rims -->
+  <path d="M190,220 A60,60 0 0,0 310,220" stroke="#C05832" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M190,220 A60,60 0 0,1 310,220" stroke="#7D8E48" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="20 200"/> 
+  <!-- Adjusted ring to look like the image split -->
+  
+  <!-- Inner Ring detail -->
+  <circle cx="250" cy="220" r="55" stroke="#4C5828" stroke-width="2" fill="none" opacity="0.5"/>
+
+  <!-- Monogram -->
+  <text x="225" y="255" fill="#C05832" font-size="90" font-family="'Arial Black', sans-serif" font-weight="900" text-anchor="middle">F</text>
+  <text x="275" y="255" fill="#7D8E48" font-size="90" font-family="'Arial Black', sans-serif" font-weight="900" text-anchor="middle">R</text>
+
+  <!-- Fork (Left) -->
+  <path d="M150,180 L150,230 Q150,280 165,280 L165,310 Q150,310 140,270 L140,180 Z" class="primary"/>
+  <rect x="144" y="170" width="5" height="40" class="primary" rx="2"/>
+  <rect x="154" y="170" width="5" height="40" class="primary" rx="2"/>
+  <rect x="134" y="170" width="5" height="40" class="primary" rx="2"/>
+
+  <!-- Spoon (Right) -->
+  <path d="M350,210 L350,280 Q350,310 335,310 L335,330 Q350,330 360,290 L360,210 Z" class="accent"/>
+  <ellipse cx="355" cy="190" rx="20" ry="30" class="accent" transform="rotate(10 355 190)"/>
+
+  <!-- Main Text -->
+  <text x="250" y="380" class="primary" font-size="52" font-family="'Arial Black', sans-serif" font-weight="900" text-anchor="middle" letter-spacing="1">FRIENDS</text>
+  
+  <!-- Sub Text with Leaves -->
+  <path d="M150,405 Q140,405 135,395 Q135,410 150,410 Z" class="accent"/>
+  <text x="250" y="410" class="accent" font-size="24" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" letter-spacing="3">RESTAURANT</text>
+  <path d="M350,405 Q360,405 365,395 Q365,410 350,410 Z" class="accent"/>
+</svg>

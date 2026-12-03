@@ -1,0 +1,1377 @@
+/* ==========================================================================
+   PROFESSIONAL & ATTRACTIVE TABLE BOOKING COLOR THEME (TODAY ONLY)
+   Warm Hospitality Palette: Royal Blue, Amber Gold, Vibrant Orange & Soft Slate
+   ========================================================================== */
+
+.simple-booking-page {
+    padding: 18px 16px 40px;
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: inherit;
+    color: #1E293B;
+}
+
+/* Header */
+.simple-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    gap: 12px;
+}
+
+.simple-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #FFF7ED;
+    border: 1.5px solid #FFEDD5;
+    color: #EA580C;
+    padding: 4px 11px;
+    border-radius: 20px;
+    font-size: 11.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 6px;
+    box-shadow: 0 2px 6px rgba(234, 88, 12, 0.08);
+}
+
+.simple-title {
+    font-size: 25px;
+    font-weight: 800;
+    color: #0F2942;
+    margin: 0 0 4px;
+    letter-spacing: -0.5px;
+}
+
+.simple-desc {
+    font-size: 13px;
+    color: #64748B;
+    margin: 0;
+    font-weight: 500;
+}
+
+.my-bookings-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #EFF6FF;
+    border: 1.5px solid #BFDBFE;
+    color: #1D4ED8;
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.my-bookings-btn:hover,
+.my-bookings-btn.active {
+    background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%);
+    color: #FFFFFF;
+    border-color: #1E40AF;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    transform: translateY(-1px);
+}
+
+/* Main Form Card */
+.simple-form-card {
+    background: #FFFFFF;
+    border-radius: 22px;
+    border: 1.5px solid #E2E8F0;
+    padding: 22px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    position: relative;
+    overflow: hidden;
+}
+
+.simple-form-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #EA580C 0%, #F59E0B 50%, #3B82F6 100%);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.group-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: #1E293B;
+}
+
+.step-num {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
+    color: #FFFFFF;
+    font-size: 11.5px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(234, 88, 12, 0.25);
+}
+
+/* 1. Today Only Card */
+.today-only-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: linear-gradient(135deg, #EFF6FF 0%, #F0F9FF 100%);
+    border: 1.5px solid #BFDBFE;
+    border-radius: 16px;
+    padding: 14px 16px;
+    flex-wrap: wrap;
+}
+
+.today-left-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.today-calendar-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    border: 1.5px solid #BFDBFE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.12);
+}
+
+.today-date-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.today-title {
+    font-size: 14.5px;
+    font-weight: 800;
+    color: #1E3A8A;
+}
+
+.today-sub {
+    font-size: 11.5px;
+    color: #0284C7;
+    font-weight: 600;
+}
+
+.today-locked-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #1E40AF;
+    color: #FFFFFF;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* 2. Number of Guests (Distinct Professional Color Themes) */
+.guest-pills-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+@media (min-width: 480px) {
+    .guest-pills-row {
+        grid-template-columns: repeat(7, 1fr);
+    }
+}
+
+.guest-card-pro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 10px 4px;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+    position: relative;
+    border: 1.5px solid transparent;
+}
+
+.guest-card-pro:hover {
+    transform: translateY(-3px);
+}
+
+.guest-card-icon {
+    font-size: 17px;
+    line-height: 1;
+}
+
+.guest-card-num {
+    font-size: 14px;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.guest-card-tag {
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+/* 1. Solo Dining - Azure Blue */
+.guest-card-pro.guest-blue {
+    background: #EFF6FF;
+    border-color: #BFDBFE;
+    color: #1D4ED8;
+}
+.guest-card-pro.guest-blue:hover {
+    border-color: #60A5FA;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+.guest-card-pro.guest-blue.active {
+    background: linear-gradient(135deg, #0284C7 0%, #0EA5E9 100%);
+    border-color: #0284C7;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(2, 132, 199, 0.32);
+    transform: translateY(-3px) scale(1.03);
+}
+
+/* 2. Couple - Romantic Rose */
+.guest-card-pro.guest-rose {
+    background: #FFF1F2;
+    border-color: #FECDD3;
+    color: #E11D48;
+}
+.guest-card-pro.guest-rose:hover {
+    border-color: #FB7185;
+    box-shadow: 0 4px 12px rgba(225, 29, 72, 0.15);
+}
+.guest-card-pro.guest-rose.active {
+    background: linear-gradient(135deg, #E11D48 0%, #F43F5E 100%);
+    border-color: #E11D48;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(225, 29, 72, 0.32);
+    transform: translateY(-3px) scale(1.03);
+}
+
+/* 3. Trio - Warm Amber Gold */
+.guest-card-pro.guest-amber {
+    background: #FFFBEB;
+    border-color: #FDE68A;
+    color: #B45309;
+}
+.guest-card-pro.guest-amber:hover {
+    border-color: #FBBF24;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.15);
+}
+.guest-card-pro.guest-amber.active {
+    background: linear-gradient(135deg, #D97706 0%, #F59E0B 100%);
+    border-color: #D97706;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(217, 119, 6, 0.32);
+    transform: translateY(-3px) scale(1.03);
+}
+
+/* 4. Family - Fresh Emerald Green */
+.guest-card-pro.guest-emerald {
+    background: #ECFDF5;
+    border-color: #A7F3D0;
+    color: #059669;
+}
+.guest-card-pro.guest-emerald:hover {
+    border-color: #34D399;
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.15);
+}
+.guest-card-pro.guest-emerald.active {
+    background: linear-gradient(135deg, #059669 0%, #10B981 100%);
+    border-color: #059669;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(5, 150, 105, 0.32);
+    transform: translateY(-3px) scale(1.03);
+}
+
+/* 5. Group - Caribbean Teal */
+.guest-card-pro.guest-teal {
+    background: #F0FDFA;
+    border-color: #99F6E4;
+    color: #0D9488;
+}
+.guest-card-pro.guest-teal:hover {
+    border-color: #2DD4BF;
+    box-shadow: 0 4px 12px rgba(13, 148, 136, 0.15);
+}
+.guest-card-pro.guest-teal.active {
+    background: linear-gradient(135deg, #0D9488 0%, #14B8A6 100%);
+    border-color: #0D9488;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(13, 148, 136, 0.32);
+    transform: translateY(-3px) scale(1.03);
+}
+
+/* 6. Party - Royal Indigo */
+.guest-card-pro.guest-indigo {
+    background: #EEF2FF;
+    border-color: #C7D2FE;
+    color: #4338CA;
+}
+.guest-card-pro.guest-indigo:hover {
+    border-color: #818CF8;
+    box-shadow: 0 4px 12px rgba(67, 56, 202, 0.15);
+}
+.guest-card-pro.guest-indigo.active {
+    background: linear-gradient(135deg, #4338CA 0%, #6366F1 100%);
+    border-color: #4338CA;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(67, 56, 202, 0.32);
+    transform: translateY(-3px) scale(1.03);
+}
+
+/* 7. VIP Banquet - Luxury Purple */
+.guest-card-pro.guest-purple {
+    background: #FAF5FF;
+    border-color: #E9D5FF;
+    color: #7E22CE;
+}
+.guest-card-pro.guest-purple:hover {
+    border-color: #C084FC;
+    box-shadow: 0 4px 12px rgba(126, 34, 206, 0.15);
+}
+.guest-card-pro.guest-purple.active {
+    background: linear-gradient(135deg, #7E22CE 0%, #A855F7 100%);
+    border-color: #7E22CE;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(126, 34, 206, 0.32);
+    transform: translateY(-3px) scale(1.03);
+}
+
+/* 3. Professional 1-Hour Time Slot Selection */
+.slot-group-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.slot-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 2px;
+}
+
+.slot-session-pills {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #F1F5F9;
+    padding: 3px;
+    border-radius: 14px;
+    border: 1px solid #E2E8F0;
+}
+
+.session-filter-pill {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #64748B;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.session-filter-pill:hover {
+    color: #1E293B;
+}
+
+.session-filter-pill.active {
+    background: #FFFFFF;
+    color: #0F2942;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+}
+
+.session-count-badge {
+    background: #E2E8F0;
+    color: #475569;
+    padding: 1px 5px;
+    border-radius: 8px;
+    font-size: 9.5px;
+    font-weight: 800;
+}
+
+.session-filter-pill.active .session-count-badge {
+    background: #0F2942;
+    color: #FFFFFF;
+}
+
+.slots-compact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px;
+}
+
+@media (min-width: 520px) {
+    .slots-compact-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.slot-pill-compact {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 10px 11px;
+    border-radius: 15px;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+    border: 1.5px solid transparent;
+    position: relative;
+}
+
+.slot-pill-compact:hover {
+    transform: translateY(-2px);
+}
+
+.slot-compact-top {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.slot-compact-icon-chip {
+    width: 24px;
+    height: 24px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.slot-time-col {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.slot-compact-time {
+    font-size: 13.5px;
+    font-weight: 900;
+    letter-spacing: -0.2px;
+    line-height: 1.1;
+}
+
+.slot-time-end {
+    font-size: 10px;
+    font-weight: 600;
+    opacity: 0.8;
+    line-height: 1.1;
+}
+
+.slot-pop-dot {
+    font-size: 11px;
+}
+
+.slot-check-badge {
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    color: currentColor;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.slot-compact-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+    padding-top: 4px;
+    border-top: 1px dashed rgba(0, 0, 0, 0.08);
+}
+
+.slot-period-micro {
+    font-size: 9.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    opacity: 0.88;
+}
+
+.slot-duration-micro {
+    font-size: 8.5px;
+    font-weight: 800;
+    padding: 1.5px 5px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.2px;
+}
+
+/* 1. Lunch 12 PM - Golden Amber */
+.slot-pill-compact.slot-amber {
+    background: #FFFBEB;
+    border-color: #FDE68A;
+    color: #92400E;
+}
+.slot-pill-compact.slot-amber:hover {
+    border-color: #F59E0B;
+    box-shadow: 0 4px 14px rgba(217, 119, 6, 0.16);
+}
+.slot-pill-compact.slot-amber .slot-duration-micro {
+    background: #FEF3C7;
+    color: #92400E;
+}
+.slot-pill-compact.slot-amber.active {
+    background: linear-gradient(135deg, #D97706 0%, #F59E0B 100%);
+    border-color: #D97706;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(217, 119, 6, 0.32);
+    transform: translateY(-2px) scale(1.02);
+}
+.slot-pill-compact.slot-amber.active .slot-check-badge {
+    color: #D97706;
+}
+
+/* 2. Lunch 1 PM - Warm Tangerine */
+.slot-pill-compact.slot-orange {
+    background: #FFF7ED;
+    border-color: #FED7AA;
+    color: #C2410C;
+}
+.slot-pill-compact.slot-orange:hover {
+    border-color: #FB923C;
+    box-shadow: 0 4px 14px rgba(234, 88, 12, 0.16);
+}
+.slot-pill-compact.slot-orange .slot-duration-micro {
+    background: #FFEDD5;
+    color: #C2410C;
+}
+.slot-pill-compact.slot-orange.active {
+    background: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
+    border-color: #EA580C;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(234, 88, 12, 0.32);
+    transform: translateY(-2px) scale(1.02);
+}
+.slot-pill-compact.slot-orange.active .slot-check-badge {
+    color: #EA580C;
+}
+
+/* 3. Late Lunch 2 PM - Fresh Mint Emerald */
+.slot-pill-compact.slot-emerald {
+    background: #ECFDF5;
+    border-color: #A7F3D0;
+    color: #047857;
+}
+.slot-pill-compact.slot-emerald:hover {
+    border-color: #34D399;
+    box-shadow: 0 4px 14px rgba(5, 150, 105, 0.16);
+}
+.slot-pill-compact.slot-emerald .slot-duration-micro {
+    background: #D1FAE5;
+    color: #047857;
+}
+.slot-pill-compact.slot-emerald.active {
+    background: linear-gradient(135deg, #059669 0%, #10B981 100%);
+    border-color: #059669;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(5, 150, 105, 0.32);
+    transform: translateY(-2px) scale(1.02);
+}
+.slot-pill-compact.slot-emerald.active .slot-check-badge {
+    color: #059669;
+}
+
+/* 4. Sunset Dinner 6 PM - Sunset Coral Rose */
+.slot-pill-compact.slot-rose {
+    background: #FFF1F2;
+    border-color: #FECDD3;
+    color: #BE123C;
+}
+.slot-pill-compact.slot-rose:hover {
+    border-color: #FB7185;
+    box-shadow: 0 4px 14px rgba(225, 29, 72, 0.16);
+}
+.slot-pill-compact.slot-rose .slot-duration-micro {
+    background: #FFE4E6;
+    color: #BE123C;
+}
+.slot-pill-compact.slot-rose.active {
+    background: linear-gradient(135deg, #E11D48 0%, #F43F5E 100%);
+    border-color: #E11D48;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(225, 29, 72, 0.32);
+    transform: translateY(-2px) scale(1.02);
+}
+.slot-pill-compact.slot-rose.active .slot-check-badge {
+    color: #E11D48;
+}
+
+/* 5. Prime Dinner 7 PM - Royal Sapphire Blue */
+.slot-pill-compact.slot-blue {
+    background: #EFF6FF;
+    border-color: #BFDBFE;
+    color: #1D4ED8;
+}
+.slot-pill-compact.slot-blue:hover {
+    border-color: #60A5FA;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.16);
+}
+.slot-pill-compact.slot-blue .slot-duration-micro {
+    background: #DBEAFE;
+    color: #1D4ED8;
+}
+.slot-pill-compact.slot-blue.active {
+    background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%);
+    border-color: #1E40AF;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.32);
+    transform: translateY(-2px) scale(1.02);
+}
+.slot-pill-compact.slot-blue.active .slot-check-badge {
+    color: #1E40AF;
+}
+
+/* 6. Prime Dinner 8 PM - Royal Indigo */
+.slot-pill-compact.slot-indigo {
+    background: #EEF2FF;
+    border-color: #C7D2FE;
+    color: #3730A3;
+}
+.slot-pill-compact.slot-indigo:hover {
+    border-color: #818CF8;
+    box-shadow: 0 4px 14px rgba(67, 56, 202, 0.16);
+}
+.slot-pill-compact.slot-indigo .slot-duration-micro {
+    background: #E0E7FF;
+    color: #3730A3;
+}
+.slot-pill-compact.slot-indigo.active {
+    background: linear-gradient(135deg, #4338CA 0%, #6366F1 100%);
+    border-color: #4338CA;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(67, 56, 202, 0.32);
+    transform: translateY(-2px) scale(1.02);
+}
+.slot-pill-compact.slot-indigo.active .slot-check-badge {
+    color: #4338CA;
+}
+
+/* 7. Dinner 9 PM - Caribbean Teal */
+.slot-pill-compact.slot-teal {
+    background: #F0FDFA;
+    border-color: #99F6E4;
+    color: #0F766E;
+}
+.slot-pill-compact.slot-teal:hover {
+    border-color: #2DD4BF;
+    box-shadow: 0 4px 14px rgba(13, 148, 136, 0.16);
+}
+.slot-pill-compact.slot-teal .slot-duration-micro {
+    background: #CCFBF1;
+    color: #0F766E;
+}
+.slot-pill-compact.slot-teal.active {
+    background: linear-gradient(135deg, #0D9488 0%, #14B8A6 100%);
+    border-color: #0D9488;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(13, 148, 136, 0.32);
+    transform: translateY(-2px) scale(1.02);
+}
+.slot-pill-compact.slot-teal.active .slot-check-badge {
+    color: #0D9488;
+}
+
+/* 8. Late Night 10 PM - Luxury Amethyst Purple */
+.slot-pill-compact.slot-purple {
+    background: #FAF5FF;
+    border-color: #E9D5FF;
+    color: #6B21A8;
+}
+.slot-pill-compact.slot-purple:hover {
+    border-color: #C084FC;
+    box-shadow: 0 4px 14px rgba(126, 34, 206, 0.16);
+}
+.slot-pill-compact.slot-purple .slot-duration-micro {
+    background: #F3E8FF;
+    color: #6B21A8;
+}
+.slot-pill-compact.slot-purple.active {
+    background: linear-gradient(135deg, #7E22CE 0%, #A855F7 100%);
+    border-color: #7E22CE;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(126, 34, 206, 0.32);
+    transform: translateY(-2px) scale(1.02);
+}
+.slot-pill-compact.slot-purple.active .slot-check-badge {
+    color: #7E22CE;
+}
+
+.slot-pill-compact.active .slot-compact-icon-chip {
+    background: rgba(255, 255, 255, 0.25);
+    color: #FFFFFF;
+}
+
+.slot-pill-compact.active .slot-compact-meta {
+    border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+.slot-pill-compact.active .slot-duration-micro {
+    background: rgba(255, 255, 255, 0.25);
+    color: #FFFFFF;
+}
+
+/* Live Selected Slot Preview Bar */
+.selected-slot-preview-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 14px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    background: #F8FAFC;
+    margin-top: 2px;
+    transition: all 0.25s ease;
+}
+
+.selected-slot-preview-bar .preview-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.selected-slot-preview-bar .preview-indicator-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #10B981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+    animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.2); opacity: 0.75; }
+}
+
+.selected-slot-preview-bar .preview-text {
+    font-size: 12.5px;
+    color: #1E293B;
+}
+
+.selected-slot-preview-bar .preview-badge {
+    font-size: 10.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 2px 8px;
+    border-radius: 8px;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    color: #0F2942;
+}
+
+/* 4. Tables Grid */
+.tables-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+@media (min-width: 480px) {
+    .tables-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+.table-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 10px 8px;
+    background: #F8FAFC;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.table-btn:hover {
+    border-color: #7DD3FC;
+    background: #F0F9FF;
+    transform: translateY(-2px);
+}
+
+.table-btn.active {
+    background: linear-gradient(135deg, #0284C7 0%, #0EA5E9 100%);
+    border-color: #0284C7;
+    color: #FFFFFF;
+    font-weight: 800;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.25);
+    transform: translateY(-2px);
+}
+
+.t-name {
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.t-seats {
+    font-size: 10.5px;
+    opacity: 0.85;
+}
+
+/* 5. Professional Colorful Contact Details Section */
+.contact-section-pro {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed #E2E8F0;
+}
+
+.contact-header-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.contact-sub-badge {
+    font-size: 11px;
+    font-weight: 800;
+    color: #059669;
+    background: #ECFDF5;
+    border: 1px solid #A7F3D0;
+    padding: 3px 9px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.inputs-row-pro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+@media (max-width: 540px) {
+    .inputs-row-pro {
+        grid-template-columns: 1fr;
+    }
+}
+
+.input-card-pro {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: 16px;
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+.input-card-pro:focus-within {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3.5px rgba(37, 99, 235, 0.12), 0 4px 12px rgba(37, 99, 235, 0.06);
+    transform: translateY(-1px);
+}
+
+.input-card-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.user-icon-bg {
+    background: #EFF6FF;
+    color: #2563EB;
+    border: 1px solid #BFDBFE;
+}
+
+.phone-icon-bg {
+    background: #ECFDF5;
+    color: #059669;
+    border: 1px solid #A7F3D0;
+}
+
+.input-card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.input-micro-label {
+    font-size: 10.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    color: #64748B;
+    margin-bottom: 2px;
+}
+
+.input-card-body input {
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0F172A;
+    outline: none;
+    width: 100%;
+    font-family: inherit;
+    padding: 0;
+}
+
+.input-card-body input::placeholder {
+    color: #94A3B8;
+    font-weight: 500;
+}
+
+.phone-input-inline {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.country-code-pill {
+    font-size: 12px;
+    font-weight: 800;
+    color: #059669;
+    background: #ECFDF5;
+    padding: 1px 6px;
+    border-radius: 6px;
+    border: 1px solid #A7F3D0;
+    line-height: 1.2;
+}
+
+.contact-guarantee-note {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+    color: #047857;
+    background: #F0FDF4;
+    padding: 7px 12px;
+    border-radius: 10px;
+    border: 1px solid #DCFCE7;
+    font-weight: 600;
+}
+
+/* Action Footer & Summary Chips */
+.action-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.booking-summary-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 8px;
+    background: linear-gradient(135deg, #F0FDF4 0%, #EFF6FF 100%);
+    border: 1.5px solid #BFDBFE;
+    padding: 10px 14px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(37, 99, 235, 0.05);
+}
+
+.summary-chip-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+}
+
+.sum-lbl {
+    font-size: 9.5px;
+    font-weight: 800;
+    color: #64748B;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.sum-val {
+    font-size: 13px;
+    font-weight: 900;
+    color: #0F2942;
+}
+
+.summary-chip-divider {
+    width: 1px;
+    height: 24px;
+    background: #CBD5E1;
+}
+
+.simple-primary-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    background: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
+    color: #FFFFFF;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 16px;
+    font-size: 14.5px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(234, 88, 12, 0.35);
+    transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.simple-primary-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(234, 88, 12, 0.45);
+}
+
+.simple-primary-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* My Bookings Section */
+.my-bookings-section {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section-title {
+    font-size: 17px;
+    font-weight: 800;
+    color: #0F2942;
+    margin: 0;
+}
+
+.empty-card {
+    text-align: center;
+    padding: 34px 20px;
+    background: #FFFFFF;
+    border-radius: 20px;
+    border: 1.5px solid #E2E8F0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.empty-card p {
+    font-size: 13px;
+    color: #64748B;
+    margin: 0;
+}
+
+.bookings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.simple-booking-card {
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.booking-pass-id {
+    font-size: 12px;
+    font-weight: 800;
+    color: #475569;
+    font-family: monospace;
+}
+
+.status-pill {
+    font-size: 11px;
+    font-weight: 800;
+    color: #059669;
+    background: #ECFDF5;
+    border: 1px solid #A7F3D0;
+    padding: 3px 9px;
+    border-radius: 12px;
+}
+
+.card-body {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.table-box {
+    background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+    color: #FFFFFF;
+    border-radius: 14px;
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 64px;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.table-lbl {
+    font-size: 8.5px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    opacity: 0.8;
+}
+
+.table-num {
+    font-size: 19px;
+    font-weight: 900;
+    color: #FFFFFF;
+}
+
+.details-box {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.detail-row {
+    font-size: 12.5px;
+    color: #334155;
+    margin: 0;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid #F1F5F9;
+    padding-top: 10px;
+}
+
+.cancel-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #FEF2F2;
+    border: 1px solid #FECACA;
+    color: #DC2626;
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.cancel-btn:hover {
+    background: #FEE2E2;
+}
+
+/* Confirmation Modal */
+.simple-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 1000;
+}
+
+.simple-modal-card {
+    background: #FFFFFF;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 390px;
+    padding: 24px;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+.close-modal-btn {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: #F1F5F9;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #64748B;
+}
+
+.modal-icon-wrap {
+    margin-bottom: 10px;
+}
+
+.modal-title {
+    font-size: 21px;
+    font-weight: 900;
+    color: #0F2942;
+    margin: 0 0 4px;
+}
+
+.modal-sub {
+    font-size: 12.5px;
+    color: #64748B;
+    margin: 0 0 16px;
+}
+
+.modal-details-box {
+    background: #F8FAFC;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.modal-table-badge {
+    background: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
+    color: #FFFFFF;
+    border-radius: 12px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 56px;
+    box-shadow: 0 4px 12px rgba(234, 88, 12, 0.25);
+}
+
+.modal-table-badge span {
+    font-size: 8.5px;
+    font-weight: 800;
+    opacity: 0.85;
+    letter-spacing: 0.5px;
+}
+
+.modal-table-badge strong {
+    font-size: 18px;
+    font-weight: 900;
+    color: #FFFFFF;
+}
+
+.modal-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.modal-info-list p {
+    font-size: 12px;
+    color: #334155;
+    margin: 0;
+}
+
+.modal-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.modal-preorder-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
+    color: #FFFFFF;
+    border: none;
+    padding: 12px;
+    border-radius: 14px;
+    font-size: 13.5px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(234, 88, 12, 0.25);
+    transition: all 0.2s;
+}
+
+.modal-preorder-btn:hover {
+    transform: translateY(-1px);
+}
+
+.modal-done-btn {
+    background: #F1F5F9;
+    border: 1px solid #CBD5E1;
+    color: #1E293B;
+    padding: 11px;
+    border-radius: 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.modal-done-btn:hover {
+    background: #E2E8F0;
+}

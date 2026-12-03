@@ -1,0 +1,171 @@
+.tracking-page {
+    padding: 24px 20px 120px;
+}
+
+.tracking-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.back-btn {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: var(--text1);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    transition: all 0.15s ease;
+}
+
+.back-btn:active {
+    transform: scale(0.92);
+    background: var(--border);
+}
+
+.tracking-header h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text1);
+    letter-spacing: -0.3px;
+    margin: 0;
+}
+
+.status-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: 40px;
+    padding-left: 12px;
+}
+
+.step-item {
+    display: flex;
+    gap: 16px;
+    padding-bottom: 32px;
+    position: relative;
+}
+
+.step-item:last-child {
+    padding-bottom: 0;
+}
+
+.step-line {
+    position: absolute;
+    left: 11px;
+    /* Center of icon (24px) ~ 12px */
+    top: 24px;
+    bottom: 0;
+    width: 2px;
+    background: var(--border);
+    z-index: 0;
+}
+
+.step-item:last-child .step-line {
+    display: none;
+}
+
+.step-icon {
+    width: 24px;
+    height: 24px;
+    z-index: 1;
+    background: var(--background);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-scnd);
+}
+
+.step-item.active .step-icon {
+    color: var(--primary);
+}
+
+.step-item.active .step-line {
+    background: var(--primary);
+}
+
+.spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--primary-light);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spinner 0.8s linear infinite;
+}
+
+@keyframes spinner {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.step-content h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: var(--text-scnd);
+}
+
+.step-item.active .step-content h4 {
+    color: var(--text-main);
+}
+
+.status-text {
+    font-size: 12px;
+    color: var(--text-scnd);
+}
+
+.order-details-card {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 24px;
+}
+
+.icon-bg {
+    width: 64px;
+    height: 64px;
+    background: var(--primary-light);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 16px;
+}
+
+.order-details-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.time-est {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.note {
+    font-size: 14px;
+    color: var(--text-scnd);
+    margin-bottom: 24px;
+}
+
+.help-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}

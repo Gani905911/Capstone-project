@@ -1,0 +1,225 @@
+.product-detail-page {
+    background: white;
+    min-height: 100vh;
+    position: relative;
+    padding-bottom: 32px;
+}
+
+.detail-header {
+    width: 100%;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.detail-title-sm {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.icon-btn {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+}
+
+.image-wrapper {
+    height: 220px;
+    width: 90%;
+    margin: 4px auto 16px auto;
+    overflow: hidden;
+    border-radius: 24px;
+    box-shadow: var(--shadow-md);
+    position: relative;
+}
+
+.fav-btn-overlay {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: white;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    z-index: 5;
+}
+
+.fav-btn-overlay:active {
+    transform: scale(0.9);
+}
+
+.detail-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.detail-content {
+    padding: 20px 24px;
+}
+
+.detail-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+}
+
+.detail-title-row h2 {
+    font-size: 24px;
+    font-weight: 700;
+    flex: 1;
+}
+
+.price-tag {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.rating-row {
+    display: flex;
+    gap: 8px;
+    color: var(--text-scnd);
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.detail-desc {
+    color: var(--text-scnd);
+    line-height: 1.5;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.section {
+    margin-bottom: 16px;
+}
+
+.section h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.text-sm {
+    font-size: 14px;
+    color: var(--text-scnd);
+}
+
+.section-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.qty-mini-control {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1.5px solid var(--primary);
+    border-radius: 8px;
+    overflow: hidden;
+    height: 32px;
+    box-shadow: 0 4px 12px rgba(255, 112, 67, 0.1);
+}
+
+.q-mini-btn {
+    background: white;
+    border: none;
+    width: 32px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.q-mini-btn:hover {
+    background: var(--primary-light);
+}
+
+.q-mini-btn:active {
+    background: var(--primary);
+    color: white;
+}
+
+.q-mini-val {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--text-main);
+    padding: 0 10px;
+    min-width: 30px;
+    text-align: center;
+    border-left: 1px solid #FFE0D4;
+    border-right: 1px solid #FFE0D4;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.q-animate {
+    animation: qPop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes qPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.button-section {
+    margin-top: 24px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.add-to-cart-lg {
+    width: auto;
+    min-width: 200px;
+    padding: 14px 32px;
+    background: var(--primary);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.add-to-cart-lg.adding {
+    background: var(--accent);
+    transform: scale(0.98);
+}
